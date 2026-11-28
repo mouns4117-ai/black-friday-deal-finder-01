@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BF Deal Finder — Real Black Friday Deals, Checked Nov 28, 2026</title>
+<meta name="description" content="A Black Friday deal finder with 20 real deals from Amazon, Best Buy, Target and Walmart — each with its store link, sale price, usual price, check time, and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">Black Friday 2026 &middot; Nov 27&ndash;30</p>
+    <h1>BF Deal Finder</h1>
+    <p class="tagline">Real deals, checked by hand. Every price below was read off the store's own page or a deals roundup on Nov 27&ndash;28, 2026 — with the usual price, the check time, and an honest verdict on whether it is actually a deal.</p>
+    <dl class="stats" id="stats"></dl>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Find a deal">
+    <input id="q" type="search" placeholder="Search deals — try “airpods”, “tv”, “dyson”…" aria-label="Search deals">
+    <select id="category" aria-label="Filter by category">
+      <option value="">All categories</option>
+    </select>
+    <select id="store" aria-label="Filter by store">
+      <option value="">All stores</option>
+    </select>
+    <select id="minOff" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="15">15% off or more</option>
+      <option value="25">25% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="off">Biggest discount first</option>
+      <option value="save">Biggest saving first</option>
+      <option value="price">Lowest price first</option>
+      <option value="name">Name A&ndash;Z</option>
+    </select>
+  </section>
+
+  <p class="count" id="count" aria-live="polite"></p>
+  <section class="grid" id="grid"></section>
+
+  <section class="detail" id="detail" hidden></section>
+
+  <section class="how">
+    <h2>How the verdict works</h2>
+    <p>Every deal carries a verdict based on its cut against the store's own usual price — not a made-up list price:</p>
+    <ul>
+      <li><strong class="v-real">Real deal</strong> — 25% off or more. A genuine cut.</li>
+      <li><strong class="v-deep">Deep cut</strong> — 40% off or more. The best of the weekend.</li>
+      <li><strong class="v-decent">Decent</strong> — 15&ndash;24% off. Worth it if you already wanted it.</li>
+      <li><strong class="v-weak">Weak</strong> — under 15% off. Barely a deal; we say so instead of dressing it up.</li>
+    </ul>
+    <p class="fine">Prices were checked Nov 27&ndash;28, 2026 and can change or sell out. Always confirm the price on the store page before you buy. This site loads no network resources of its own: all data lives in its own files.</p>
+  </section>
+</main>
+
+<footer>
+  <p>BF Deal Finder — a Black Friday deal finder built for make.fun's “Build the best real Black Friday deal finder” bounty. Deals from Amazon, Best Buy, Target and Walmart. Not affiliated with any store.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
